@@ -4,7 +4,7 @@ AI Gateway MCP — MEOK AI Labs. Multi-model routing, load balancing, fallback c
 
 import sys, os
 sys.path.insert(0, os.path.expanduser('~/clawd/meok-labs-engine/shared'))
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, os, time, hashlib
 from datetime import datetime, timezone
